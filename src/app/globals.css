@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700;1,800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200");
+
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #110d15;
+  --color-pink: #fe97b9;
+  --color-pink-dark: #e582a4;
+  --color-purple-light: #d6beff;
+  --color-purple-glow: rgba(214, 190, 255, 0.2);
+  --color-surface: #1d1821;
+  --color-surface-2: #231d28;
+  --color-muted: #b0a8b4;
+  --color-foreground: #faf0fd;
+
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+  --font-vietnam: "Be Vietnam Pro", sans-serif;
+  --font-material: "Material Symbols Outlined";
+}
+
+html,
+body {
+  background-color: #110d15;
+  color: #faf0fd;
+  font-family: var(--font-vietnam);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.material-symbols-outlined {
+  font-family: var(--font-material);
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}

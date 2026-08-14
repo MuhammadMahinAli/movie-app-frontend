@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Decorative Backdrop Star" opacity="0.2" filter="url(#filter0_f_0_8)">
+<path id="Icon" d="M20 10L18.75 7.25L16 6L18.75 4.75L20 2L21.25 4.75L24 6L21.25 7.25L20 10V10M20 24L18.75 21.25L16 20L18.75 18.75L20 16L21.25 18.75L24 20L21.25 21.25L20 24V24M10 21L7.5 15.5L2 13L7.5 10.5L10 5L12.5 10.5L18 13L12.5 15.5L10 21V21" fill="#C8B1F0"/>
+</g>
+<defs>
+<filter id="filter0_f_0_8" x="0" y="0" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_0_8"/>
+</filter>
+</defs>
+</svg>
